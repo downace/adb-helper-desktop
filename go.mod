@@ -1,8 +1,6 @@
 module github.com/downace/adb-helper-desktop
 
-go 1.23.0
-
-toolchain go1.24.0
+go 1.24.0
 
 require (
 	// Commit 6539193 fixes https://github.com/fyne-io/systray/issues/62
@@ -10,7 +8,7 @@ require (
 	github.com/betamos/zeroconf v0.1.8-0.20250208023331-d559d61612b7
 	github.com/saintfish/chardet v0.0.0-20230101081208-5e3ef4b5456d
 	github.com/wailsapp/wails/v2 v2.10.1
-	golang.org/x/text v0.23.0
+	golang.org/x/text v0.31.0
 	gopkg.in/yaml.v3 v3.0.1
 )
 
@@ -40,12 +38,12 @@ require (
 	github.com/valyala/fasttemplate v1.2.2 // indirect
 	github.com/wailsapp/go-webview2 v1.0.19 // indirect
 	github.com/wailsapp/mimetype v1.4.1 // indirect
-	golang.org/x/crypto v0.36.0 // indirect
-	golang.org/x/mod v0.23.0 // indirect
-	golang.org/x/net v0.38.0 // indirect
-	golang.org/x/sync v0.12.0 // indirect
-	golang.org/x/sys v0.31.0 // indirect
-	golang.org/x/tools v0.30.0 // indirect
+	golang.org/x/crypto v0.45.0 // indirect
+	golang.org/x/mod v0.29.0 // indirect
+	golang.org/x/net v0.47.0 // indirect
+	golang.org/x/sync v0.18.0 // indirect
+	golang.org/x/sys v0.38.0 // indirect
+	golang.org/x/tools v0.38.0 // indirect
 )
 
 // replace github.com/wailsapp/wails/v2 v2.10 => /home/jbot/go/pkg/mod
